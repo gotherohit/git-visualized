@@ -5,7 +5,7 @@ from pathlib import Path
 SKIP_DIRS = {".git", "__pycache__"}
 
 # One file should never be allowed to eat the whole context window.
-MAX_BYTES = 40_000
+MAX_BYTES = 30_000
 
 
 def iter_python_files(root):
