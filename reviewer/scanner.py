@@ -2,7 +2,7 @@
 
 from pathlib import Path
 
-SKIP_DIRS = {".git", "__pycache__"}
+SKIP_DIRS = {".git", "__pycache__", ".venv", "venv", "node_modules"}
 
 # One file should never be allowed to eat the whole context window.
 MAX_BYTES = 30_000
