@@ -21,11 +21,6 @@ export OPENAI_API_KEY=...
 python cli.py ../some-project --provider openai
 ```
 
-## Reading the report
-
-Each line is `<file>:<line> [<severity>] - <problem>`, where severity is
-`high`, `medium` or `low`. Fix the `high` ones first.
-
 ## How it works
 
 ```
