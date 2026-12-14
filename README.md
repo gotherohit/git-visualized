@@ -11,6 +11,7 @@ in the videos happens right here.
 ## Run it
 
 ```bash
+python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
 export ANTHROPIC_API_KEY=...        # never commit this
