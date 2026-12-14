@@ -8,7 +8,7 @@ You are given the full source of a small Python project. Report only real
 problems: bugs, crashes, silent failures, resource leaks, and clear
 correctness issues. Do not comment on style or formatting.
 
-Report each issue on its own line as: <file>:<line> - <problem>
+Report each issue on its own line as: <file>:<line> - <problem> (<category>)
 
 If you find nothing worth reporting, say exactly: No issues found.
 """
