@@ -29,3 +29,6 @@ REVIEW_PROMPT = ChatPromptTemplate.from_messages(
 def format_codebase(files):
     """Lay the files out as one string the model can read."""
     return "\n\n".join(f"--- {path} ---\n{source}" for path, source in files)
+
+# The only severities the reviewer is allowed to use.
+SEVERITIES = ("high", "medium", "low")
